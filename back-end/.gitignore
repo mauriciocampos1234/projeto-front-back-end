@@ -1,0 +1,23 @@
+node_modules/
+
+# Build output / caches
+dist/
+build/
+coverage/
+.nyc_output/
+.cache/
+
+# Logs
+logs/
+*.log
+
+# Env / secrets (NÃO versionar)
+.env
+.env.*
+!.env.example
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

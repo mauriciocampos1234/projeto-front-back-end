@@ -1,0 +1,47 @@
+.app {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 3rem 1rem;
+}
+
+.app h1 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #fff;
+}
+
+.app form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 1rem;
+  margin-bottom: 2rem;
+}
+
+.app form input, .app form button {
+  padding: 0.8rem;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+}
+
+.app form button {
+  background: linear-gradient(135deg, #9e48e9, #9ed765);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.app button:hover {
+  opacity: 0.9;
+}
+
+.app .user-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+

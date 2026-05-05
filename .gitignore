@@ -1,0 +1,39 @@
+# ===== Global (root) ignores =====
+
+# Dependencies
+**/node_modules/
+
+# Build outputs
+**/dist/
+**/dist-ssr/
+**/build/
+**/out/
+
+# Test coverage
+**/coverage/
+**/.nyc_output/
+
+# Tool caches
+**/.vite/
+**/.cache/
+**/.parcel-cache/
+**/.turbo/
+**/.eslintcache
+
+# Logs
+**/logs/
+**/*.log
+
+# Env / secrets (NÃO versionar)
+**/.env
+**/.env.*
+!**/.env.example
+
+# Editor / OS
+**/.vscode/
+**/.idea/
+**/.DS_Store
+**/Thumbs.db
+
+# Debug/repro artifacts
+**/*.local

@@ -1,0 +1,21 @@
+.user-card{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background-color: #fff;
+    padding: 1rem;
+    border-radius: 0.75rem;
+}
+
+.user-card-avatar{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.user-card-info{
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
